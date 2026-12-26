@@ -48,9 +48,18 @@ const features: HomeFeature[] = [
 export default function HomePage() {
   return (
     <div>
+      <div className="flex justify-center py-6">
+        <img
+          src="/logos/NEXA-logo.png"
+          alt="NEXA Logo"
+          className="h-28 w-auto object-contain"
+        />
+      </div>
+
       <HomeHero />
       <Separator />
       <HomeFeatures features={features} />
+
       <div className="border-t bg-muted/10">
         <HomeCTA />
       </div>
